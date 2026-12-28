@@ -1,18 +1,26 @@
-<!-- ═══════════════════════════════ HEADER ═══════════════════════════════ -->
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0d1117,50:0c2d6b,100:1f6feb&text=Daniel%20Flores&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer&descSize=22&descAlignY=57&animation=fadeIn" width="100%" alt="Daniel Flores — Full Stack Developer"/><br/>
-<!-- ID CARD (lanyard 3D renderizado con React Bits + Three.js) -->
-<a href="https://github.com/danyflores10"><img src="./assets/lanyard-id.webp" width="240" alt="Daniel Flores — Developer ID"/></a>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&height=45&lines=Full+Stack+Developer;Laravel+%C2%B7+Next.js+%C2%B7+Django;Architecting+Scalable+Solutions;Clean+Code+%26+Best+Practices;From+Frontend+to+Deployment" alt="Typing SVG"/>
+<!-- ═══════════════════════════════ SOBRE MÍ ═══════════════════════════════ -->
+<!-- Izquierda: ID CARD (lanyard 3D renderizado con React Bits + Three.js) -->
+<a href="https://github.com/danyflores10"><img align="left" src="./assets/lanyard-id.webp" width="240" alt="Daniel Flores — Developer ID"/></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=danyflores10&label=PROFILE%20VIEWS&color=1f6feb&labelColor=0d1117&style=for-the-badge" alt="Profile Views"/>
-<a href="https://github.com/danyflores10?tab=followers"><img src="https://img.shields.io/github/followers/danyflores10?label=FOLLOWERS&style=for-the-badge&logo=github&logoColor=58a6ff&color=1f6feb&labelColor=0d1117" alt="Followers"/></a>
+<!-- Derecha: presentación (el título tiene versión clara y oscura) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sobre-mi-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sobre-mi-light.svg"/>
+  <img src="./assets/sobre-mi-light.svg" width="460" alt="Sobre mí — Construyendo experiencias digitales con propósito"/>
+</picture>
 
-</div>
+Soy **Daniel Wilson Flores Aguilar**, egresado de la carrera de Ingeniería de Sistemas de la Universidad Privada Franz Tamayo (Unifranz). Tengo 23 años y me dedico al desarrollo de software, con el compromiso de crear soluciones digitales eficientes, funcionales y orientadas a resolver necesidades reales.
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=false&vCenter=true&width=460&height=45&lines=Full+Stack+Developer;Laravel+%C2%B7+Next.js+%C2%B7+Django;Architecting+Scalable+Solutions;Clean+Code+%26+Best+Practices;From+Frontend+to+Deployment" alt="Full Stack Developer — Laravel · Next.js · Django"/>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=danyflores10&label=PROFILE%20VIEWS&color=1f6feb&labelColor=0d1117&style=for-the-badge" alt="Profile Views"/>
+  <a href="https://github.com/danyflores10?tab=followers"><img src="https://img.shields.io/github/followers/danyflores10?label=FOLLOWERS&style=for-the-badge&logo=github&logoColor=58a6ff&color=1f6feb&labelColor=0d1117" alt="Followers"/></a>
+</p>
+
+<br clear="left"/>
 
 <br/>
 
