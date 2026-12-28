@@ -15,10 +15,14 @@ Soy **Daniel Wilson Flores Aguilar**, egresado de la carrera de Ingeniería de S
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=false&vCenter=true&width=460&height=45&lines=Full+Stack+Developer;Laravel+%C2%B7+Next.js+%C2%B7+Django;Architecting+Scalable+Solutions;Clean+Code+%26+Best+Practices;From+Frontend+to+Deployment" alt="Full Stack Developer — Laravel · Next.js · Django"/>
 
-<img src="https://komarev.com/ghpvc/?username=danyflores10&label=PROFILE%20VIEWS&color=1f6feb&labelColor=0d1117&style=for-the-badge" alt="Profile Views"/>
-<a href="https://github.com/danyflores10?tab=followers"><img src="https://img.shields.io/github/followers/danyflores10?label=FOLLOWERS&style=for-the-badge&logo=github&logoColor=58a6ff&color=1f6feb&labelColor=0d1117" alt="Followers"/></a>
+<p>
+  <img src="https://komarev.com/ghpvc/?username=danyflores10&label=PROFILE%20VIEWS&color=1f6feb&labelColor=0d1117&style=for-the-badge" alt="Profile Views"/>
+  <a href="https://github.com/danyflores10?tab=followers"><img src="https://img.shields.io/github/followers/danyflores10?label=FOLLOWERS&style=for-the-badge&logo=github&logoColor=58a6ff&color=1f6feb&labelColor=0d1117" alt="Followers"/></a>
+</p>
 
 <br clear="left"/>
+
+<br/>
 
 <!-- ═══════════════════════════════ TECH STACK ═══════════════════════════════ -->
 <div align="center">
